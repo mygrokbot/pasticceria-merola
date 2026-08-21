@@ -1,0 +1,18 @@
+{
+  "priorita": "8",
+  "nome": "Pasticceria Merola",
+  "settore": "Pasticceria",
+  "categoria": "Pasticceria",
+  "indirizzo": "Via Vittorio Emanuele, 14",
+  "cap": "73028",
+  "citta": "Otranto",
+  "provincia": "LE",
+  "telefono": "+39 327 794 8791",
+  "canale": "WhatsApp",
+  "rating": "4.7",
+  "recensioni": "1546",
+  "top300": "",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Pasticceria%20Merola&query_place_id=ChIJy31sqA9BRBMRMzhBJXRC7J0",
+  "slug": "pasticceria-merola",
+  "subdomain": "pasticceria-merola.divalore.studio"
+}
